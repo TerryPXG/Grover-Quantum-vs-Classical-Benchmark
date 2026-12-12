@@ -1,4 +1,4 @@
-# Grover Quantum vs. Classical Search Benchmark
+A comparative algorithmic study evaluating **classical linear range search** — complexity $\mathcal{O}(N)$ — implemented in **C** against **Grover's quantum search algorithm** — complexity $\mathcal{O}(\sqrt{N})$ — simulated in **Python (Qiskit Aer)**.
 
 A comparative algorithmic study evaluating **classical linear range search** ($\mathcal{O}(N)$) implemented in **C** against **Grover's quantum search algorithm** ($\mathcal{O}(\sqrt{N})$) simulated in **Python (Qiskit Aer)**.
 
