@@ -1,7 +1,5 @@
 A comparative algorithmic study evaluating **classical linear range search** — complexity $\mathcal{O}(N)$ — implemented in **C** against **Grover's quantum search algorithm** — complexity $\mathcal{O}(\sqrt{N})$ — simulated in **Python (Qiskit Aer)**.
 
-A comparative algorithmic study evaluating **classical linear range search** ($\mathcal{O}(N)$) implemented in **C** against **Grover's quantum search algorithm** ($\mathcal{O}(\sqrt{N})$) simulated in **Python (Qiskit Aer)**.
-
 ## Overview
 * **Classical Baseline (`classical_search.c`):** Dynamically allocates an unsorted integer array of size $N$, performs a sequential range scan $[low, high]$, and measures CPU execution time via `<time.h>`.
 * **Quantum Implementation (`grover_search.py`):** Dynamically constructs a boolean `PhaseOracle` for target integer ranges, applies uniform Hadamard superposition followed by $\lfloor \frac{\pi}{4}\sqrt{N/M} \rfloor$ Grover diffusion iterations, and executes statevector/shot simulation on `AerSimulator`.
