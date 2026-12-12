@@ -17,9 +17,12 @@ A comparative algorithmic study evaluating **classical linear range search** ($\
 
 ## Build & Run
 
+### Quantum Search (python)
+pip install qiskit qiskit-aer matplotlib
+python grover_search.py
+
 ### Classical Search (C)
 ```bash
 gcc -O2 classical_search.c -o classical_search
 ./classical_search
-pip install qiskit qiskit-aer matplotlib
-python grover_search.py
+
